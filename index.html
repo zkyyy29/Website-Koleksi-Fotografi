@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lensa | Visual Diary</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">LENSA.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#gallery">Galeri</a></li>
+            <li><a href="#about">Tentang</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Menangkap Momen,<br>Mengabadikan Cerita.</h1>
+            <p>Visual Diary oleh Dzaki Nur Fazri</p>
+            <a href="#gallery" class="btn-scroll">Lihat Karya</a>
+        </div>
+    </header>
+
+    <section id="gallery" class="gallery-section">
+        <div class="section-title">
+            <h2>Galeri Foto</h2>
+            <div class="line"></div>
+        </div>
+        
+        <div class="gallery-slider-window">
+            <div class="gallery-track" id="galleryTrack">
+                
+                <div class="gallery-page">
+                    <div class="gallery-grid">
+                        
+                        <div class="gallery-item hidden-item">
+                            <img src="image/cat-1.jpg" alt="Cat Sitting">
+                            <div class="overlay"><h3>Chill</h3><p>Santai Sore</p></div>
+                        </div>
+
+                        <div class="gallery-item hidden-item">
+                            <img src="image/flower-1.jpg" alt="Flower Dew">
+                            <div class="overlay"><h3>Macro</h3><p>Embun Pagi</p></div>
+                        </div>
+
+                        <div class="gallery-item hidden-item">
+                            <img src="image/cat-2.jpg" alt="Cat Portrait">
+                            <div class="overlay"><h3>Portrait</h3><p>Tatapan</p></div>
+                        </div>
+
+                        <div class="gallery-item hidden-item">
+                            <img src="image/sky-2.jpg" alt="Dramatic Sky">
+                            <div class="overlay"><h3>Twilight</h3><p>Langit Senja</p></div>
+                        </div>
+
+                         <div class="gallery-item hidden-item">
+                            <img src="image/mantis.jpg" alt="Mantis">
+                            <div class="overlay"><h3>Exotic</h3><p>Kamuflase</p></div>
+                        </div>
+
+                        <div class="gallery-item hidden-item">
+                            <img src="image/bicycle.jpg" alt="Bicycle">
+                            <div class="overlay"><h3>Vibes</h3><p>Langit Biru</p></div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="gallery-page">
+                    <div class="gallery-grid">
+                        
+                        <div class="gallery-item hidden-item">
+                            <img src="image/road-2.jpg" alt="Path">
+                            <div class="overlay"><h3>Nature</h3><p>Jalan Setapak</p></div>
+                        </div>
+
+                        <div class="gallery-item hidden-item">
+                            <img src="image/bugs.jpg" alt="Bugs">
+                            <div class="overlay"><h3>Colony</h3><p>Kehidupan Kecil</p></div>
+                        </div>
+
+                        <div class="gallery-item hidden-item">
+                            <img src="image/cat-3.jpg" alt="Cat and Bike">
+                            <div class="overlay"><h3>Story</h3><p>Teman Setia</p></div>
+                        </div>
+
+                        <div class="gallery-item hidden-item">
+                            <img src="image/sky-1.jpg" alt="Cloudy">
+                            <div class="overlay"><h3>Horizon</h3><p>Sejauh Mata</p></div>
+                        </div>
+
+                        <div class="gallery-item hidden-item">
+                            <img src="image/flower-2.jpg" alt="Pink Flower">
+                            <div class="overlay"><h3>Bloom</h3><p>Mekar Merona</p></div>
+                        </div>
+
+                        <div class="gallery-item hidden-item">
+                            <img src="image/road-1.jpg" alt="Street">
+                            <div class="overlay"><h3>Morning</h3><p>Suasana Pagi</p></div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="slider-controls">
+            <button class="slider-btn active" onclick="slideGallery(0)">1</button>
+            <button class="slider-btn" onclick="slideGallery(1)">2</button>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="section-title">
+            <h2>Tentang Saya</h2>
+            <div class="line"></div>
+        </div>
+        <div class="about-content hidden-item">
+            <p>
+                Hai, saya Dzaki Nur Fazri.<br><br>
+                Saya bukan fotografer profesional, hanya seseorang yang menikmati keindahan dunia lewat lensa kamera. 
+                Web ini adalah galeri pribadi tempat saya menyimpan hasil eksplorasi visual, dari <i>hunting</i> foto dadakan 
+                hingga sekadar mengabadikan cerita-cerita kecil yang saya temui di perjalanan.
+            </p>
+            <p style="margin-top: 20px; font-style: italic; color: #888; margin-bottom: 40px;">
+                "Memotret adalah cara saya menekan tombol jeda pada waktu."
+            </p>
+
+            <div class="contact-links">
+                
+                <a href="mailto:dzakinurfazri04@gmail.com" class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>dzakinurfazri04@gmail.com</span>
+                </a>
+
+                <a href="https://instagram.com/dzakinf_29" target="_blank" class="contact-item">
+                    <i class="fab fa-instagram"></i>
+                    <span>@dzakinf_29</span>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Lensa Photography.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
